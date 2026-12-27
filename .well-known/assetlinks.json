@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "doy.melodify.com",
+      "sha256_cert_fingerprints": [
+        "82:60:A5:9F:EA:83:02:2E:FD:B9:5C:EF:BF:80:0D:C2:1E:68:4D:67:ED:D0:F2:EA:D2:7B:D4:9E:CE:1B:CF:29"
+      ]
+    }
+  }
+]
